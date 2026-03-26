@@ -4,7 +4,7 @@
 
 This project analyzes personal expense data to identify spending patterns, category-wise distribution, and monthly trends.
 
-The dataset was generated and analyzed using Python, and visualized using Power BI.
+The dataset was generated for practice purposes and analyzed using Python, with visualizations created in Power BI.
 
 ---
 
@@ -55,6 +55,7 @@ The dataset contains 100 expense records with the following fields:
 * Spending shows a **declining trend over time**, with January having the highest expenses.
 * The **average expense (~4,779)** suggests moderate spending per transaction.
 * The highest single expense (**9,905**) was recorded in the **Entertainment category**, indicating occasional high-value lifestyle spending.
+* Since the dataset is synthetically generated, some patterns (such as monthly trends) may not reflect real-world behavior.
 
 ---
 
@@ -66,7 +67,11 @@ Power BI was used to create:
 * Monthly spending trend (Line Chart)
 * Total and average expense indicators
 
-(Screenshots are included in the `dashboard/` folder.)
+---
+
+## 📊 Dashboard Preview
+
+![Dashboard](dashboard/dashboard.png)
 
 ---
 
@@ -88,7 +93,7 @@ Power BI was used to create:
 
 ## 📌 Conclusion
 
-This project demonstrates basic data analysis skills including data cleaning, aggregation, and visualization. It highlights how Python and Power BI can be used together to extract meaningful insights from data.
+This project demonstrates core data analysis skills including data cleaning, aggregation, and visualization. It highlights how Python and Power BI can be combined to extract meaningful insights from structured data.
 
 ---
 
@@ -96,7 +101,3 @@ This project demonstrates basic data analysis skills including data cleaning, ag
 
 Hirusha Sandaruwan
 Aspiring Data Analyst | Future Data Scientist 
-
-
-
-
